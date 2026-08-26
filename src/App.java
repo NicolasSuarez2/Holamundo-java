@@ -43,7 +43,7 @@ public class App {
         double promedio = (nota1 + nota2 + nota3) / 3;
         System.out.println("El promedio del estudiante es: " + promedio);
         sc.close();
-        */
+        
         System.out.print("¿Cuál es su nota final? ");
         double nota1 = sc.nextDouble();
         if (nota1 >= 90) {
@@ -57,5 +57,52 @@ public class App {
         }
         sc.close();
         
-        }
-    }
+        System..out.print("Introduce el radio del círculo: ");
+        double radio = scanner.nextDouble();
+        
+        double area = Math.PI * Math.pow(radio, 2);
+        
+        System.out.println("El área del círculo es: " + area);        
+        
+        edad = 18;
+        String mensaje = (edad >= 18) ? "Mayor de edad" : "Menor de edad";
+        System.out.println(mensaje);
+
+        switch (dia) {
+            case 1:
+                nombreDia = "Lunes";
+                break;
+            case 2:
+                nombreDia = "Martes";
+                break;
+            case 3:
+                nombreDia = "Miércoles";
+                break;
+            case 4:
+                nombreDia = "Jueves";
+                break;
+            case 5:
+                nombreDia = "Viernes";
+                break;
+            case 6:
+                nombreDia = "Sábado";
+                break;
+            case 7:
+                nombreDia = "Domingo";
+                break;
+            default:
+                nombreDia = "Día inválido";
+            System.out.println(nombreDia);
+        sc.close();
+
+        int dia = 7;
+        String nombreDia;
+
+        */
+    }   
+    
+}
+
+        
+        
+    
