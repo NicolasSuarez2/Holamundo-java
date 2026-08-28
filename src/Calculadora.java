@@ -60,14 +60,14 @@ sc.close();
         System.out.println(numero + " x " + i + " = " + (numero * i));
 
     }
-*/
+
     for (int fila = 1; fila <= 4; fila++) {
         for (int columna = 1; fila <= 4; fila++) {
             for (int col = 1; col <= 4; col++) {
             System.out.print("* ");
         }
         System.out.println();
-    }     
-}  
-}
-}    
+    }  
+*/
+    }
+}       

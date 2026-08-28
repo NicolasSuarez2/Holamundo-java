@@ -12,6 +12,9 @@ public class MiClase {
     private int entero = 5;
     private double decimal = entero;
     private String calculadora = "Calculadora";
-
-
+    private String triangulo = "Triangulo";
+    private String contador = "Contador";
+    private String breakContinue = "BreakContinue";
+    private String validarEdad = "ValidarEdad";
+    private String menu = "Menu";
 }   
